@@ -1,0 +1,411 @@
+.banner-container {
+  position: relative;
+  width: 100%;
+}
+
+.width {
+  display: block;
+  width: 100%;
+  height: 1000px;
+}
+
+.title {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffcc00;
+  font-size: 100px;
+  margin: 0;
+}
+
+.buttons {
+  position: absolute;
+  top:85%;
+  left:50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  margin: 0;
+}
+
+.buttons td {
+  padding: 10px 18px;
+  border: 1px solid #acc4ff;
+}
+
+table {
+  border:4px solid #acc4ff;
+}
+
+a {
+  text-decoration:none;
+}
+                                                    /*网页一*/
+.card-container {
+  display: flex;
+  flex-wrap:wrap;
+}
+
+.card1 {
+  width: 50%;
+  box-sizing:border-box;
+  padding: 1px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  margin: 0;
+}
+
+.card1:hover {
+  transform: rotate(-2deg) scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card1 img {
+  width:100%;
+  height:100%;
+}
+                                               /*网页一子网页*/
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.grid-item {
+  background-color: #ffffff;
+  border: 2px solid #ffcc00;
+  aspect-ratio: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.grid-item img {
+  width:100%;
+  height:100%;
+  object-fit: cover;
+}
+                                            /*网页二*/
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", sans-serif;
+}
+
+.guide {
+  padding: 80px 20px 60px;
+  background: #131219;
+  color: #e9e3d8;
+}
+
+.guide h1 {
+  margin: 0 0 6px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: normal;
+  letter-spacing: 6px;
+  color: #f2e2bd;
+}
+
+.guide .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.guide .card {
+  width: 180px;
+  padding: 26px 16px 20px;
+  text-align: center;
+  background: #1b1923;
+  border: 1px solid #3a3225;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #f2e2bd;
+}
+
+.guide .card img {
+  width: 100px;
+  height: 100px;
+}
+
+.guide .card h2 {
+  margin: 14px 0 0;
+  font-size: 18px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.guide .card p {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #7d766c;
+}
+                                          /*网页二子网页*/
+.guide .item {
+  display: flex;
+  gap: 26px;
+  max-width: 900px;
+  margin: 0 auto 14px;
+  padding: 22px;
+  background: #1b1923;
+  border: 1px solid #3a3225;
+  border-radius: 12px;
+}
+
+.guide .item img {
+  width: 140px;
+  height: 140px;
+  border-radius: 8px;
+}
+
+.guide .item h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: normal;
+  color: #f2e2bd;
+}
+
+.guide .star {
+  margin-left: 8px;
+  font-size: 13px;
+  color: #f3d489;
+}
+
+.guide .skill {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #c8c1b5;
+}
+
+.guide .story {
+  margin: 0 0 10px;
+  padding-left: 12px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #a49c90;
+  border-left: 2px solid #3a3225;
+}
+
+.guide .from {
+  margin: 0;
+  font-size: 13px;
+  color: #7d766c;
+}
+
+.guide .grade {
+  max-width: 900px;
+  margin: 36px auto 14px;
+  padding-bottom: 8px;
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  color: #d3bc8e;
+  border-bottom: 1px solid #3a3225;
+}
+
+                                                     /*网页三*/
+.guide.relic-page {
+  padding: 80px 20px 90px;
+  background: #f7f2e8;
+  color: #3a3229;
+}
+
+.guide .relic-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  max-width: 1240px;
+  margin: 0 auto 8px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #2f2820;
+}
+
+.guide .relic-head h1 {
+  margin: 0;
+  text-align: left;
+  font-size: 44px;
+  font-weight: normal;
+  letter-spacing: 16px;
+  color: #2f2820;
+}
+
+.guide .relic-meta,
+.guide .relic-get {
+  font-size: 12px;
+  color: #8a7f6e;
+}
+
+.guide .relic-meta {
+  margin: 0 0 8px;
+}
+
+.guide .relic-group {
+  max-width: 1240px;
+  margin: 52px auto 26px;
+  padding-bottom: 12px;
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 6px;
+  border-bottom: 1px solid #ded3bf;
+}
+
+.guide .relic-group.gold,
+.guide .relic.gold .relic-rar {
+  color: #a8802c;
+}
+
+.guide .relic-group.purple,
+.guide .relic.purple .relic-rar {
+  color: #7b4fb0;
+}
+
+.guide .relic-group.blue,
+.guide .relic.blue .relic-rar {
+  color: #3f72b0;
+}
+
+.guide .relic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 46px 34px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.guide .relic {
+  display: flex;
+  flex-direction: column;
+}
+
+.guide .relic-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  margin-bottom: 15px;
+}
+
+.guide .relic-art img {
+  max-width: 132px;
+  max-height: 132px;
+  border-radius: 10px;
+  box-shadow: 0 2px 9px rgba(74, 56, 30, .15);
+  transition: 0.32s;
+}
+
+.guide .relic:hover .relic-art img {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(74, 56, 30, .22);
+}
+
+.guide .relic-name {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: normal;
+  color: #2f2820;
+}
+
+.guide .relic-rar {
+  margin: 0 0 10px;
+  font-size: 12px;
+}
+
+.guide .relic-sec {
+  margin: 0 0 7px;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #5a5145;
+}
+
+.guide .relic-key {
+  color: #8a6a2e;
+}
+
+.guide .relic-get {
+  margin: auto 0 0;
+  padding-top: 11px;
+  line-height: 1.75;
+  border-top: 1px dotted #cfc3ad;
+}
+
+                                              /*网页四*/
+.guide.elements-page {
+  padding: 24px 26px 16px;
+  background: #e8f2fb;
+  color: #2f3d4a;
+}
+
+.guide.elements-page h1 {
+  color: #1f4e79;
+}
+
+.guide.elements-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.guide.elements-page th,
+.guide.elements-page td {
+  padding: 3px 9px;
+  border: 1px solid #cfe0ef;
+  text-align: left;
+}
+
+.guide.elements-page tbody th {
+  background: #d9ebf9;
+}
+
+.el-fire {
+  color: #c9432a;
+}
+
+.el-water {
+  color: #1f6cb0;
+}
+
+.el-ice {
+  color: #2a8fa8;
+}
+
+.el-electro {
+  color: #6f43ad;
+}
+
+.el-anemo {
+  color: #178a6e;
+}
+
+.el-geo {
+  color: #a8761d;
+}
+
+.el-dendro {
+  color: #4c8a22;
+}
+
+                                                      /*网页五*/
+.guide .tcg-sec {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.guide .tcg-sec ul {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 14px;
+  line-height: 2.1;
+  color: #c8c1b5;
+}
+
+.guide .tcg-sec b {
+  color: #f2e2bd;
+  font-weight: normal;
+}

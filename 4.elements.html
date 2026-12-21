@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>元素反应</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="guide elements-page">
+    <h1>元 素 反 应</h1>
+
+    <table>
+        <tr>
+            <th>反应</th>
+            <th>触发元素</th>
+            <th>效果</th>
+        </tr>
+        <tr>
+            <th colspan="3">基础反应</th>
+        </tr>
+        <tr>
+            <td>蒸发</td>
+            <td><span class="el-water">水</span> + <span class="el-fire">火</span></td>
+            <td>倍率 2.0（水触发火）/ 1.5（火触发水），增幅本次伤害。</td>
+        </tr>
+        <tr>
+            <td>融化</td>
+            <td><span class="el-fire">火</span> + <span class="el-ice">冰</span></td>
+            <td>倍率 2.0（火触发冰）/ 1.5（冰触发火），增幅本次伤害。</td>
+        </tr>
+        <tr>
+            <td>超载</td>
+            <td><span class="el-fire">火</span> + <span class="el-electro">雷</span></td>
+            <td>倍率 2.75，半径 5 米的火元素范围伤害，附带 90 点钝击削韧。</td>
+        </tr>
+        <tr>
+            <td>超导</td>
+            <td><span class="el-ice">冰</span> + <span class="el-electro">雷</span></td>
+            <td>倍率 1.5，5 米冰元素范围伤害，目标物抗降低 40%，持续 12 秒。</td>
+        </tr>
+        <tr>
+            <td>感电</td>
+            <td><span class="el-water">水</span> + <span class="el-electro">雷</span></td>
+            <td>倍率 2.0，持续造成雷元素伤害，并会向周围挂水的敌人传导。</td>
+        </tr>
+        <tr>
+            <td>冻结</td>
+            <td><span class="el-water">水</span> + <span class="el-ice">冰</span></td>
+            <td>不造成伤害，目标无法行动；连续冻结的持续时间会逐次变短。</td>
+        </tr>
+        <tr>
+            <td>碎冰</td>
+            <td>冻结 + 钝击 / <span class="el-geo">岩</span></td>
+            <td>倍率 3.0，解除冻结并造成一次物理伤害。</td>
+        </tr>
+        <tr>
+            <td>扩散</td>
+            <td><span class="el-anemo">风</span> + 火 / 水 / 雷 / 冰</td>
+            <td>倍率 0.6，6 米范围，造成对应元素伤害并向外附着。</td>
+        </tr>
+        <tr>
+            <td>燃烧</td>
+            <td><span class="el-fire">火</span> + <span class="el-dendro">草</span></td>
+            <td>倍率 0.25，1 米范围，每 0.25 秒结算一次（每秒 4 次）。</td>
+        </tr>
+        <tr>
+            <td>绽放</td>
+            <td><span class="el-water">水</span> + <span class="el-dendro">草</span></td>
+            <td>倍率 2.0，5 米范围，生成草原核（最多同存 5 个，存在 6 秒）。</td>
+        </tr>
+        <tr>
+            <td>超绽放</td>
+            <td>草原核 + <span class="el-electro">雷</span></td>
+            <td>倍率 3.0，草原核转为具备追踪能力的蔓生弹。</td>
+        </tr>
+        <tr>
+            <td>烈绽放</td>
+            <td>草原核 + <span class="el-fire">火</span></td>
+            <td>倍率 3.0，5 米范围，造成更强的草元素范围伤害。</td>
+        </tr>
+        <tr>
+            <td>结晶</td>
+            <td><span class="el-geo">岩</span> + 火 / 水 / 雷 / 冰</td>
+            <td>不造成伤害，生成元素晶片（存在 15 秒），拾取得结晶盾，同元素伤害吸收 250%。</td>
+        </tr>
+        <tr>
+            <td>原激化</td>
+            <td><span class="el-electro">雷</span> + <span class="el-dendro">草</span></td>
+            <td>不造成伤害，为目标施加激元素附着，持续 6~9.5 秒。</td>
+        </tr>
+        <tr>
+            <td>超激化 / 蔓激化</td>
+            <td><span class="el-electro">雷</span> / <span class="el-dendro">草</span> + 激元素</td>
+            <td>倍率 1.15（雷）/ 1.25（草），为本次伤害追加一段基础伤害区加成，可暴击。</td>
+        </tr>
+        <tr>
+            <th colspan="3">月反应</th>
+        </tr>
+        <tr>
+            <td>月感电</td>
+            <td><span class="el-water">水</span> + <span class="el-electro">雷</span></td>
+            <td>倍率 3.0。雷暴云每 2 秒雷击同时附有水雷的目标，4 秒内无共存附着即消散。</td>
+        </tr>
+        <tr>
+            <td>月绽放</td>
+            <td><span class="el-water">水</span> + <span class="el-dendro">草</span></td>
+            <td>无反应倍率，照常生成草原核，并产「草露」（上限 3）供特定角色消耗。</td>
+        </tr>
+        <tr>
+            <td>月结晶</td>
+            <td><span class="el-water">水</span> + <span class="el-geo">岩</span></td>
+            <td>倍率 1.6。生成 3 枚月笼，累计 3 次后自动谐奏造成岩伤。</td>
+        </tr>
+        <tr>
+            <td colspan="3">需「月兆祝赐」角色异化触发，可暴击、无视防御，不受元素增伤影响。</td>
+        </tr>
+        <tr>
+            <th colspan="3">星反应</th>
+        </tr>
+        <tr>
+            <td>星超导</td>
+            <td><span class="el-ice">冰</span> + <span class="el-electro">雷</span></td>
+            <td>基础系数 1.0，极星辉域内升至 2.0。敌人物抗 -40%，全队冰雷伤害加成 20%~40%。</td>
+        </tr>
+        <tr>
+            <td>星扩散</td>
+            <td><span class="el-anemo">风</span> + <span class="el-ice">冰</span></td>
+            <td>星扩·风倍率 0.75，生成星辉风旋，3 秒或引爆 6 次时结算，星扩·冰倍率 2.0 / 3.0。</td>
+        </tr>
+        <tr>
+            <td colspan="3">需特定角色在队才能触发；伤害可暴击、无视防御，但与月曜增伤互不相通。</td>
+        </tr>
+    </table>
+</body>
+</html>
